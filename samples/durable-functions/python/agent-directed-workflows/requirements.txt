@@ -2,4 +2,4 @@ azure-functions
 azure-functions-durable
 redis
 openai>=3.54.0
-azure-identity>=1.26.0
+azure-identity>=1.27.0
